@@ -543,6 +543,7 @@ thumb-4 {
     color: var(--muted);
     text-transform: uppercase;
     letter-spacing: 0.04em;
+    text-align: left;
 }
 
 .form-group input,
